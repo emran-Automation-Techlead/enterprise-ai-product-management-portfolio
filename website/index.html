@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Imran Ali — Technical Product Manager, AI</title>
+<style>
+  :root{
+    --navy:#0b1d3a; --navy2:#122a52; --accent:#2f6fed; --accent2:#5fd4c7;
+    --bg:#f7f9fc; --card:#ffffff; --text:#1b2433; --muted:#5b6880; --border:#e4e9f2;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);scroll-behavior:smooth;}
+  a{text-decoration:none;color:inherit;}
+  nav{position:sticky;top:0;z-index:100;background:rgba(11,29,58,0.97);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:14px 32px;color:#fff;flex-wrap:wrap;}
+  nav .brand{font-weight:700;font-size:1.1rem;letter-spacing:.3px;}
+  nav .brand span{color:var(--accent2);}
+  nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap;}
+  nav ul li a{font-size:.85rem;opacity:.85;transition:opacity .2s;}
+  nav ul li a:hover{opacity:1;color:var(--accent2);}
+  section{padding:80px 8vw;max-width:1200px;margin:0 auto;}
+  .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#1a3a6e 100%);color:#fff;padding:0 8vw;}
+  .hero .eyebrow{color:var(--accent2);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:.8rem;margin-bottom:14px;}
+  .hero h1{font-size:3rem;line-height:1.15;margin:0 0 18px;max-width:800px;}
+  .hero p{font-size:1.15rem;color:#cdd8ee;max-width:620px;line-height:1.6;}
+  .hero .cta{margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;}
+  .btn{padding:13px 28px;border-radius:8px;font-weight:600;font-size:.95rem;display:inline-block;transition:transform .15s, box-shadow .15s;}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 24px rgba(47,111,237,.35);}
+  .btn-primary:hover{transform:translateY(-2px);}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff;}
+  .btn-ghost:hover{border-color:var(--accent2);color:var(--accent2);}
+  .stat-row{display:flex;gap:40px;margin-top:48px;flex-wrap:wrap;}
+  .stat-row div{border-left:2px solid var(--accent2);padding-left:14px;}
+  .stat-row b{font-size:1.6rem;display:block;}
+  .stat-row span{font-size:.85rem;color:#b9c6e2;}
+  h2.section-title{font-size:1.9rem;margin-bottom:6px;color:var(--navy);}
+  .section-sub{color:var(--muted);margin-bottom:40px;font-size:1.02rem;max-width:720px;}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;box-shadow:0 2px 10px rgba(16,30,60,.04);}
+  .grid{display:grid;gap:22px;}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+  .grid-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+  .pill{display:inline-block;background:#eaf0fe;color:var(--accent);padding:4px 12px;border-radius:20px;font-size:.78rem;font-weight:600;margin:3px 6px 3px 0;}
+  .tag-dark{background:var(--navy);color:#fff;}
+  .tag-teal{background:#e6faf7;color:#0e8c7c;}
+  .muted{color:var(--muted);}
+  .roadmap-track{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px;}
+  .roadmap-col{min-width:220px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;}
+  .roadmap-col h4{margin:0 0 10px;color:var(--accent);font-size:.95rem;text-transform:uppercase;letter-spacing:.5px;}
+  .roadmap-col ul{margin:0;padding-left:18px;font-size:.88rem;color:var(--text);line-height:1.7;}
+  .metric-card{text-align:center;}
+  .metric-card b{font-size:2rem;color:var(--navy);display:block;}
+  .metric-card span{color:var(--muted);font-size:.85rem;}
+  table{width:100%;border-collapse:collapse;font-size:.88rem;}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);}
+  th{color:var(--muted);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.4px;}
+  .diagram-box{background:#0b1d3a;border-radius:14px;padding:26px;color:#dce6f9;font-family:monospace;font-size:.82rem;overflow-x:auto;line-height:1.7;}
+  .diagram-box .lbl{color:var(--accent2);font-weight:700;}
+  .timeline{position:relative;padding-left:28px;border-left:2px solid var(--border);}
+  .timeline-item{margin-bottom:28px;position:relative;}
+  .timeline-item::before{content:'';position:absolute;left:-34px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);}
+  .timeline-item b{display:block;color:var(--navy);}
+  .timeline-item span{color:var(--muted);font-size:.85rem;}
+  footer{background:var(--navy);color:#cdd8ee;padding:50px 8vw;text-align:center;}
+  footer a{color:var(--accent2);font-weight:600;}
+  .disclaimer{background:#fff6e6;border:1px solid #f1d9a6;color:#7a5c17;padding:14px 18px;border-radius:10px;font-size:.85rem;margin-bottom:30px;}
+  .two-col{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;}
+  @media (max-width:800px){ .hero h1{font-size:2.1rem;} .two-col{grid-template-columns:1fr;} nav ul{gap:10px;} section{padding:60px 6vw;} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">Imran Ali <span>// AI Product</span></div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#casestudy">Case Study</a></li>
+    <li><a href="#prd">PRD &amp; Roadmap</a></li>
+    <li><a href="#architecture">Architecture</a></li>
+    <li><a href="#metrics">Metrics</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+    <li><a href="#digitaltwin">Digital Twin</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div class="eyebrow">Technical Product Manager — AI</div>
+  <h1>I turn 11 years of enterprise IT operations into AI products that enterprises actually trust.</h1>
+  <p>Mohammed Imran Ali. Service Desk leader turned hands-on AI builder — RAG, LLM agents, AWS — now bringing both halves together as a Technical Product Manager for AI.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="#casestudy">View the OpsPilot AI case study</a>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/imran-ali-mohammed/" target="_blank">Connect on LinkedIn</a>
+  </div>
+  <div class="stat-row">
+    <div><b>11+ yrs</b><span>Enterprise IT &amp; Service Desk leadership</span></div>
+    <div><b>30+ FTEs</b><span>Teams led across Fortune 500 healthcare accounts</span></div>
+    <div><b>1 book</b><span>Published: "Python, Start to Agent"</span></div>
+    <div><b>AWS · RAG</b><span>Hands-on with Bedrock, LangChain, ChromaDB</span></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-sub">Positioning: an experienced technology leader transitioning into AI product management — not a career-changer starting from zero, but one bringing deep operational and technical context to the table.</p>
+  <div class="two-col">
+    <div class="card">
+      <p>I've spent 11+ years in enterprise IT, most recently as Assistant Manager — IT Service Desk, leading teams of 25–30+ across global Fortune 500 healthcare accounts. I own incident, problem and change management; SLA performance; and stakeholder relationships across ServiceNow and Jira Service Management, inside ITIL and Agile operating models.</p>
+      <p>Over the last two years I've built that same operational instinct into AI engineering skills: LLMs, RAG pipelines, embeddings, ChromaDB, LangChain/LangGraph, AI agents and tool calling, deployed on AWS (Bedrock, Lambda, API Gateway) and Hugging Face. I'm now applying both halves to Technical Product Manager and AI Product Manager roles across India and Europe.</p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0;color:var(--navy);">What I bring</h4>
+      <p class="pill tag-dark">Enterprise ITSM operations</p>
+      <p class="pill tag-dark">SLA &amp; stakeholder management</p>
+      <p class="pill tag-teal">RAG &amp; LLM engineering</p>
+      <p class="pill tag-teal">AWS (Bedrock, Lambda, IAM)</p>
+      <p class="pill">AI agents &amp; tool calling</p>
+      <p class="pill">Product strategy &amp; PRDs</p>
+      <p style="margin-top:18px;" class="muted">Target roles: Technical Product Manager – AI · AI Product Manager · Generative AI Product Manager · AI Product Owner · Enterprise AI Product Manager</p>
+      <p class="muted">Target markets: India · Germany · Netherlands · Luxembourg · Ireland · UK</p>
+    </div>
+  </div>
+</section>
+
+<section id="vision" style="background:#fff;">
+  <h2 class="section-title">Product Vision</h2>
+  <p class="section-sub">The thesis behind every document in this portfolio.</p>
+  <div class="card" style="font-size:1.1rem;line-height:1.7;">
+    "A Service Desk where no routine ticket waits on a human until a human's judgment is actually needed."
+    <p class="muted" style="margin-top:14px;font-size:.95rem;">Enterprise Service Desks face growing ticket volume against flat headcount, fragmented knowledge, and manual triage that reacts to SLA breaches instead of preventing them. OpsPilot AI is my product case study for solving this with generative AI, RAG and AI agents — governed by a human-in-the-loop model from day one.</p>
+  </div>
+</section>
+
+<section id="casestudy">
+  <div class="disclaimer">OpsPilot AI is a self-authored product concept built for this portfolio — not a shipped product, and not backed by real customers or measured results. All figures below are illustrative.</div>
+  <h2 class="section-title">OpsPilot AI — Product Case Study</h2>
+  <p class="section-sub">Enterprise AI Service Desk Automation Platform.</p>
+  <div class="grid grid-3">
+    <div class="card"><h4 style="color:var(--accent);margin-top:0;">The Problem</h4><p class="muted">High ticket volumes, repetitive queries, aged tickets, SLA breaches, manual classification, knowledge fragmentation, and slow incident resolution — all growing faster than Service Desk headcount.</p></div>
+    <div class="card"><h4 style="color:var(--accent);margin-top:0;">The Product</h4><p class="muted">AI ticket classification, aged-ticket intelligence, a RAG knowledge assistant, incident summarization, resolution recommendations, management analytics, and AI governance/audit — all gated by human approval.</p></div>
+    <div class="card"><h4 style="color:var(--accent);margin-top:0;">The Differentiator</h4><p class="muted">Governance-first, not automation-first. Built for the regulated enterprises (healthcare, financial services) where "probably right" isn't good enough and every AI action must be explainable and reversible.</p></div>
+  </div>
+</section>
+
+<section id="prd" style="background:#fff;">
+  <h2 class="section-title">Product Requirements &amp; Roadmap</h2>
+  <p class="section-sub">26 user stories across three personas, a 6-month roadmap, and RICE-scored prioritization.</p>
+  <div class="roadmap-track">
+    <div class="roadmap-col"><h4>Discovery</h4><ul><li>Service Desk leader interviews</li><li>ServiceNow data/API audit</li></ul></div>
+    <div class="roadmap-col"><h4>MVP</h4><ul><li>Ticket ingestion + classification</li><li>Human-in-the-loop approval queue</li></ul></div>
+    <div class="roadmap-col"><h4>AI Ticket Intelligence</h4><ul><li>Aged-ticket risk scoring</li><li>Confidence-based routing</li></ul></div>
+    <div class="roadmap-col"><h4>RAG Assistant</h4><ul><li>ChromaDB KB indexing</li><li>Grounded resolution suggestions</li></ul></div>
+    <div class="roadmap-col"><h4>Agentic Automation</h4><ul><li>Allowlisted low-risk actions</li><li>Admin automation console</li></ul></div>
+    <div class="roadmap-col"><h4>Enterprise Readiness</h4><ul><li>Analytics dashboard</li><li>SSO/RBAC + audit hardening</li></ul></div>
+  </div>
+  <div style="margin-top:34px;" class="card">
+    <table>
+      <tr><th>Feature</th><th>Reach</th><th>Impact</th><th>Confidence</th><th>Effort (wks)</th><th>RICE</th></tr>
+      <tr><td>Human-in-the-loop approval queue</td><td>9</td><td>9</td><td>9</td><td>4</td><td><b>182</b></td></tr>
+      <tr><td>AI ticket classification</td><td>9</td><td>8</td><td>8</td><td>4</td><td><b>144</b></td></tr>
+      <tr><td>SSO/RBAC + audit hardening</td><td>6</td><td>8</td><td>9</td><td>3</td><td><b>144</b></td></tr>
+      <tr><td>Aged-ticket risk scoring</td><td>7</td><td>8</td><td>7</td><td>3</td><td><b>131</b></td></tr>
+      <tr><td>RAG knowledge assistant</td><td>8</td><td>9</td><td>7</td><td>6</td><td><b>84</b></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="architecture">
+  <h2 class="section-title">AI Architecture</h2>
+  <p class="section-sub">AWS-native, built around a governed, auditable human-in-the-loop pipeline.</p>
+  <div class="diagram-box">
+<span class="lbl">ServiceNow / Jira SM</span> → webhook → <span class="lbl">API Gateway</span> → <span class="lbl">Lambda services</span>
+  (Classification · Aged-Ticket Risk · Summarization · Resolution Rec.)
+       │                                              │
+       ▼                                              ▼
+<span class="lbl">Bedrock / OpenAI</span> (LLM)              <span class="lbl">ChromaDB</span> (RAG over KB + ticket history, fed by S3)
+       │                                              │
+       └──────────────► <span class="lbl">Human-in-the-Loop Approval Queue</span> ◄──────────┘
+                                   │
+                        approved action only
+                                   ▼
+                    <span class="lbl">Agentic Action Orchestrator</span> → writes back to ServiceNow / Jira
+                                   │
+                                   ▼
+                  <span class="lbl">Immutable Audit Log</span> (DynamoDB, 7-yr retention) + CloudWatch
+  </div>
+  <p class="muted" style="margin-top:18px;">Full architecture with sequence diagrams in <code>/architecture/diagrams.md</code> and <code>/docs/04-technical-architecture.md</code> in the GitHub repository.</p>
+</section>
+
+<section id="metrics" style="background:#fff;">
+  <h2 class="section-title">AI Product Metrics</h2>
+  <p class="section-sub">Illustrative targets this product would be managed against.</p>
+  <div class="grid grid-4">
+    <div class="card metric-card"><b>25–35%</b><span>MTTR reduction (target)</span></div>
+    <div class="card metric-card"><b>+15pp</b><span>First Contact Resolution lift</span></div>
+    <div class="card metric-card"><b>40%</b><span>Aged-ticket backlog cut</span></div>
+    <div class="card metric-card"><b>90%+</b><span>Classification accuracy, top 20 categories</span></div>
+  </div>
+  <div class="card" style="margin-top:22px;">
+    <h4 style="margin-top:0;color:var(--navy);">Illustrative ROI (hypothetical inputs)</h4>
+    <p class="muted">20,000 tickets/month · 55% AI-eligible · 30% handle-time reduction · $35/hr agent cost → <b>~$34.6K/month labor savings</b> against an illustrative $18K platform cost, roughly <b>92% monthly ROI</b> and payback in just over a month at these assumptions. Full calculation in <code>/docs/05-ai-pm-analytics-roi.md</code>.</p>
+  </div>
+</section>
+
+<section id="strategy">
+  <h2 class="section-title">Product Strategy</h2>
+  <p class="section-sub">Vision, market, personas and positioning — condensed.</p>
+  <div class="grid grid-3">
+    <div class="card"><h4 style="margin-top:0;">Target Market</h4><p class="muted">Enterprise IT orgs, 20+ agent Service Desks, 5,000+ employees, regulated verticals (healthcare, financial services) plus MSPs.</p></div>
+    <div class="card"><h4 style="margin-top:0;">Personas</h4><p class="muted">Priya (Service Desk Manager) · Daniel (Tier 1 Agent) · Anita (Head of IT Ops / CIO delegate)</p></div>
+    <div class="card"><h4 style="margin-top:0;">Positioning</h4><p class="muted">The governance-first automation layer for Service Desks that can't afford to get AI wrong.</p></div>
+  </div>
+</section>
+
+<section id="digitaltwin" style="background:#fff;">
+  <h2 class="section-title">Existing Project — AI Digital Twin</h2>
+  <p class="section-sub">A real, deployed project — distinct from the OpsPilot AI case study above.</p>
+  <div class="card">
+    <p>A RAG-powered conversational agent built with LLMs, embeddings, ChromaDB, Python, Gradio and tool calling — answering questions about my background and projects. Deployed on Hugging Face.</p>
+    <p class="pill">LLMs</p><p class="pill">RAG</p><p class="pill">ChromaDB</p><p class="pill">Gradio</p><p class="pill">Tool calling</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="grid grid-2">
+    <div class="card">
+      <h4 style="margin-top:0;color:var(--navy);">AI / ML Engineering</h4>
+      <p class="muted">Generative AI &amp; LLMs · RAG &amp; embeddings · ChromaDB · LangChain &amp; LangGraph · AI agents &amp; tool calling · Hugging Face &amp; Gradio</p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0;color:var(--navy);">Cloud &amp; Platform</h4>
+      <p class="muted">AWS: EC2, S3, Lambda, IAM, VPC, CloudWatch, Bedrock · Python &amp; Boto3 · Terraform · Docker · Jenkins · Kubernetes · REST APIs</p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0;color:var(--navy);">IT Operations</h4>
+      <p class="muted">ServiceNow &amp; Jira Service Management · Incident, Problem &amp; Change Management · SLA Management · ITIL &amp; Agile</p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0;color:var(--navy);">Leadership</h4>
+      <p class="muted">25–30+ FTE team leadership · Global IT operations &amp; service delivery · Stakeholder management</p>
+    </div>
+  </div>
+</section>
+
+<section id="journey" style="background:#fff;">
+  <h2 class="section-title">Career Journey</h2>
+  <div class="timeline">
+    <div class="timeline-item"><b>IT Service Desk Leadership</b><span>11+ years — Assistant Manager, leading 25–30+ FTEs across global Fortune 500 healthcare accounts; incident, problem, change &amp; SLA management on ServiceNow and Jira Service Management.</span></div>
+    <div class="timeline-item"><b>Self-Directed AI Engineering</b><span>Built hands-on expertise in LLMs, RAG, ChromaDB, LangChain/LangGraph, AI agents and AWS Bedrock; published "Python, Start to Agent."</span></div>
+    <div class="timeline-item"><b>Applied AI Projects</b><span>Deployed an AI Digital Twin (RAG + Gradio) on Hugging Face, demonstrating production-style GenAI build skills.</span></div>
+    <div class="timeline-item"><b>Transitioning to AI Product Management</b><span>Building this portfolio — OpsPilot AI — to demonstrate end-to-end product thinking for Technical Product Manager – AI roles.</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p class="section-sub">Open to Technical Product Manager – AI, AI Product Manager, Generative AI Product Manager, AI Product Owner and Enterprise AI Product Manager roles in India and Europe.</p>
+  <div class="card">
+    <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/imran-ali-mohammed/" target="_blank" style="color:var(--accent);">linkedin.com/in/imran-ali-mohammed</a></p>
+    <p><b>GitHub:</b> <a href="https://github.com/emran-Automation-Techlead" target="_blank" style="color:var(--accent);">github.com/emran-Automation-Techlead</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mohammed Imran Ali — Technical Product Manager, AI portfolio. Built as a structured case study for job applications.</p>
+</footer>
+
+</body>
+</html>
